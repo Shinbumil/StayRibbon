@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.2.7",
-  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.7/stay-timeline-test-v15.apk",
-  "notes": "하단 슬라이드 바 높이 확대 (46dp → 62dp) · 테마 변경 후 홈으로 나갈 때 위젯 한 번만 리로딩"
+  "versionCode": 11,
+  "versionName": "1.2.8",
+  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.8/stay-timeline-test-v16.apk",
+  "notes": "멀티플랫폼 체인(🔗) 서브 줄 · 플랫폼 자동 감지 칩 · 이미 등록된 달력 차단 · 오버부킹 빨간 경고 강조"
 }
