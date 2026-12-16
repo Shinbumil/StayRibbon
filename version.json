@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.2.12",
-  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.12/stay-timeline-test-v20.apk",
-  "notes": "한 방 묶음 테두리 ON/OFF · 0~100% 두께 슬라이더(기본 50%=1.7dp, 위젯은 항상 0.8dp) · 알림함 소스 삭제 시 삭제·해결 시 취소선+읽음 · 알림 채널 HIGH(배너) · 알림 권한 안내 버튼 · 옵션 호실 칩 구분 · .ics 선택 형식 축소 · .ics 가져오기 호실 없이 확인"
+  "versionCode": 16,
+  "versionName": "1.2.13",
+  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.13/stay-timeline-test-v21.apk",
+  "notes": "알림함 개별 삭제(✕)·모두 지우기 · 호실을 비운 .ics 자동 분리도 다른 플랫폼 방은 호실별 체인(🔗) 줄로 · 상태바 알림 아이콘을 리본 모양으로"
 }
