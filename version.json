@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.2.9",
-  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.9/stay-timeline-test-v17.apk",
-  "notes": ".ics 파일 선택 등록 · 체인(🔗) 경계선 표시·플랫폼 배지·진한 서브 줄 색과 흰 글씨 · 옵션 문구 정리"
+  "versionCode": 13,
+  "versionName": "1.2.10",
+  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.10/stay-timeline-test-v18.apk",
+  "notes": "체인(🔗) 아이콘 호실 칸 가로 정중앙 · 홈 화면 위젯에 체인 서브 줄 별도 줄·진한 색·오버부킹 경고"
 }
