@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.2.8",
-  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.8/stay-timeline-test-v16.apk",
-  "notes": "멀티플랫폼 체인(🔗) 서브 줄 · 플랫폼 자동 감지 칩 · 이미 등록된 달력 차단 · 오버부킹 빨간 경고 강조"
+  "versionCode": 12,
+  "versionName": "1.2.9",
+  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.9/stay-timeline-test-v17.apk",
+  "notes": ".ics 파일 선택 등록 · 체인(🔗) 경계선 표시·플랫폼 배지·진한 서브 줄 색과 흰 글씨 · 옵션 문구 정리"
 }
