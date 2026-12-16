@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.2.10",
-  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.10/stay-timeline-test-v18.apk",
-  "notes": "체인(🔗) 아이콘 호실 칸 가로 정중앙 · 홈 화면 위젯에 체인 서브 줄 별도 줄·진한 색·오버부킹 경고"
+  "versionCode": 14,
+  "versionName": "1.2.11",
+  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.11/stay-timeline-test-v19.apk",
+  "notes": "한 방(부모+체인) 굵은 바깥 테두리 · 상단 알림함(🔔) · 오버부킹 즉시/전날 12시·턴오버 전날 12시 푸시 · 알림 3개월 보관"
 }
