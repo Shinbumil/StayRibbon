@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.2.13",
-  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.13/stay-timeline-test-v21.apk",
-  "notes": "알림함 개별 삭제(✕)·모두 지우기 · 호실을 비운 .ics 자동 분리도 다른 플랫폼 방은 호실별 체인(🔗) 줄로 · 상태바 알림 아이콘을 리본 모양으로"
+  "versionCode": 17,
+  "versionName": "1.2.14",
+  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.14/stay-timeline-test-v22.apk",
+  "notes": "자동 분리 달력 두 개가 같은 방에 들어와도 부모 줄(501A)이 비지 않고 부모+체인 2줄로 · 예전에 잘못 내려간 체인 줄은 부모 줄로 승격 · 위젯 한 방 묶음 테두리를 1px 안팎 실선으로"
 }
