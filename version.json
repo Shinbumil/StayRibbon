@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.2.17",
-  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.17/stay-timeline-test-v25.apk",
-  "notes": "옵션 카드 ⋮⋮ 드래그로 순서 변경·저장 · 상세 화면 꽉 채움과 📋 예약 메모 표(✈️ 도착·🛫 출국 자동) · 알림함 ✕/모두 지우기 후 재알림 방지·상태바 알림도 함께 삭제 · 메인 뷰 타임라인·달력·청소 일정 3종 + 홈 위젯 4종"
+  "versionCode": 21,
+  "versionName": "1.2.18",
+  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.18/stay-timeline-test-v26.apk",
+  "notes": "앱·위젯 날짜 칸 경계 세로 실선 전체 연장 · 알림 제목 '새 예약 2건'·'예약 변경 1건' 건수 표기(13개 언어)"
 }
