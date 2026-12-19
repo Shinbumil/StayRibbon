@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.2.16",
-  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.16/stay-timeline-test-v24.apk",
-  "notes": "알림 카테고리를 새 예약·예약 변경 / 오버부킹 / 턴오버 3개로 분리 · 새 예약·변경 알림이 앱 안 알림함(🔔)에도 저장 · 옵션에서 턴오버 알림 시간(전날 12:00 / 당일 08:00) 선택 · 점검 주기 15분"
+  "versionCode": 20,
+  "versionName": "1.2.17",
+  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.17/stay-timeline-test-v25.apk",
+  "notes": "옵션 카드 ⋮⋮ 드래그로 순서 변경·저장 · 상세 화면 꽉 채움과 📋 예약 메모 표(✈️ 도착·🛫 출국 자동) · 알림함 ✕/모두 지우기 후 재알림 방지·상태바 알림도 함께 삭제 · 메인 뷰 타임라인·달력·청소 일정 3종 + 홈 위젯 4종"
 }
