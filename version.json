@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.2.18",
-  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.18/stay-timeline-test-v26.apk",
-  "notes": "앱·위젯 날짜 칸 경계 세로 실선 전체 연장 · 알림 제목 '새 예약 2건'·'예약 변경 1건' 건수 표기(13개 언어)"
+  "versionCode": 23,
+  "versionName": "1.2.20",
+  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.20/stay-timeline-test-v28.apk",
+  "notes": "알림함·푸시 클릭 시 예약·날짜로 이동(콜드/웜 스타트·막대 강조·상세 열기) · 묶음 알림 선택 창 · 턴오버 청소 일정 이동 · DB v8 · 표시 옵션 누적 7건"
 }
