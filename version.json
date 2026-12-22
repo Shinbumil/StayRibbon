@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.2.20",
-  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.20/stay-timeline-test-v28.apk",
-  "notes": "알림함·푸시 클릭 시 예약·날짜로 이동(콜드/웜 스타트·막대 강조·상세 열기) · 묶음 알림 선택 창 · 턴오버 청소 일정 이동 · DB v8 · 표시 옵션 누적 7건"
+  "versionCode": 24,
+  "versionName": "1.2.21",
+  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.21/stay-timeline-test-v29.apk",
+  "notes": "오버부킹 알림 클릭 시 겹침 날짜로 이동(겹치는 예약 모두 강조·선택 창) · OS에서 연 .ics Booking.com 체인 줄 누락 수정 · 업데이트 확인 캐시 우회"
 }
