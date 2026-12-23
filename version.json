@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.2.24",
-  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.24/stay-timeline-test-v31.apk",
-  "notes": "무료 2호실 제한·결제 준비 화면(1월 오픈 예정) · 체인 줄 이름(부모 기준·플랫폼 배지) · 옵션 줄 이동 반짝 · 상세 체크인·체크아웃 시각 분리·직접 고치기 기본 접힘 · 삭제 시 푸시 알림 취소"
+  "versionCode": 28,
+  "versionName": "1.2.25",
+  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.25/stay-timeline-test-v32.apk",
+  "notes": "도착·출국 예정은 비행기 시간만(항공편·공항 각 1줄) · 요청/메모 등 메모 라벨은 메모 고정 · 이 예약 직접 고치기 메모 칸 정리(구조화 줄 제외·저장 보존)·기본 펼침"
 }
