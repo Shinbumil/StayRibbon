@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.2.22",
-  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.22/stay-timeline-test-v30.apk",
-  "notes": "왼쪽 호실 칸을 탭해 바로 호실 이름 변경(타임라인·달력·청소 일정) · 옵션에서 호실 수동 🔗 묶기/🔓 풀기 · 13개 언어"
+  "versionCode": 27,
+  "versionName": "1.2.24",
+  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.24/stay-timeline-test-v31.apk",
+  "notes": "무료 2호실 제한·결제 준비 화면(1월 오픈 예정) · 체인 줄 이름(부모 기준·플랫폼 배지) · 옵션 줄 이동 반짝 · 상세 체크인·체크아웃 시각 분리·직접 고치기 기본 접힘 · 삭제 시 푸시 알림 취소"
 }
