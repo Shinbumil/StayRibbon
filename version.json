@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "1.2.25",
-  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.25/stay-timeline-test-v32.apk",
-  "notes": "도착·출국 예정은 비행기 시간만(항공편·공항 각 1줄) · 요청/메모 등 메모 라벨은 메모 고정 · 이 예약 직접 고치기 메모 칸 정리(구조화 줄 제외·저장 보존)·기본 펼침"
+  "versionCode": 29,
+  "versionName": "1.2.26",
+  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.26/stay-timeline-test-v39.apk",
+  "notes": "상세 보기 좌우 스와이프·책장 넘김(같은 호실 체크인순) · 상세 창 메모 중복 제거(아래 수정 칸에만) · 본인용 sideload판 Pro 무제한·Pro 안내 창 미표시"
 }
