@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.2.26",
-  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.26/stay-timeline-test-v39.apk",
-  "notes": "상세 보기 좌우 스와이프·책장 넘김(같은 호실 체크인순) · 상세 창 메모 중복 제거(아래 수정 칸에만) · 본인용 sideload판 Pro 무제한·Pro 안내 창 미표시"
+  "versionCode": 30,
+  "versionName": "1.2.27",
+  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.27/stay-timeline-test-v40.apk",
+  "notes": "상세 보기 좌우 넘김을 같은 호실 전체 예약(로컬 DB · 체크인 순 · 중복 없음)으로 — 달 경계 없이 12월 마지막 예약에서 1월 첫 예약까지 넘어감 · 위치 표시·턴오버 손님 안내도 월 넘어 표시"
 }
