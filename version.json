@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "1.2.30",
-  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.30/stay-timeline-test-v43.apk",
-  "notes": "월간 달력 넘김 버벅임 수정 — 이미 읽어 둔 달은 바로 표시하고 불필요한 연속 타임라인 재계산 제거 · 타임라인 창은 앞 1달~뒤 3달(5달치), 끝에 닿으면 3달씩 확장 · AI 연결 안내에 예약 수정 링크 안내 추가"
+  "versionCode": 34,
+  "versionName": "1.2.31",
+  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.31/stay-timeline-test-v44.apk",
+  "notes": "월간 달력 1:1 페이저 — 손가락 따라 옆 달 예약 바까지 붙어 넘어가고 부드럽게 정착 · < > · 오늘 이동도 같은 슬라이드, 월 이동 때 깜빡임 제거"
 }
