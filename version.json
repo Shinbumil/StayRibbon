@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "1.2.29",
-  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.29/stay-timeline-test-v42.apk",
-  "notes": "날짜 머리글 정렬 수정 — 숫자(28·29·31·1·2…)가 칸 정중앙에, 턴오버 점(●)은 칸 오른쪽 위 모서리 안쪽으로 · 예약 타임라인·청소 타임라인 공통"
+  "versionCode": 33,
+  "versionName": "1.2.30",
+  "apkUrl": "https://github.com/Shinbumil/StayRibbon/releases/download/v1.2.30/stay-timeline-test-v43.apk",
+  "notes": "월간 달력 넘김 버벅임 수정 — 이미 읽어 둔 달은 바로 표시하고 불필요한 연속 타임라인 재계산 제거 · 타임라인 창은 앞 1달~뒤 3달(5달치), 끝에 닿으면 3달씩 확장 · AI 연결 안내에 예약 수정 링크 안내 추가"
 }
